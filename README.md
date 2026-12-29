@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://likainuo.com">
-    <img src="./assets/alfred-hero-banner.jpg" alt="Kainuo (Alfred) Li — Quantitative Business × Computer Science" width="100%" />
+    <img src="./assets/alfred-sierra-meadow.jpg" alt="Kainuo (Alfred) Li — Quantitative Business × Computer Science" width="100%" />
   </a>
 </p>
 
