@@ -1,14 +1,16 @@
 <p align="center">
-  <img src="./assets/sierra-ridge.jpg" alt="Kainuo Li in the Sierra mountains" width="100%" />
+  <a href="https://likainuo.com">
+    <img src="./assets/alfred-hero-banner.jpg" alt="Kainuo (Alfred) Li — Quantitative Business × Computer Science" width="100%" />
+  </a>
 </p>
 
 ### Hi, I'm Kainuo (Alfred) Li
 
-10th grader at Providence Senior High School in Charlotte, North Carolina.
-Interested in **quantitative business, economics, and computer science** — building small, honest projects and learning how markets and software fit together.
+10th grader at Providence Senior High School in Charlotte, North Carolina (Class of 2029).
+Focused on **quantitative business, economics, and computer science** — building empirical data tools, interactive web systems, and local AI workflows.
 
-- **Personal Website:** [likainuo.com](https://likainuo.com) (bilingual EN / ES)
-- **Interactive Pricing Lab:** [likainuo.com/lab](https://likainuo.com/lab)
+- **Personal Website:** [likainuo.com](https://likainuo.com) (bilingual EN / ES · scroll-driven interactive portfolio)
+- **Interactive Pricing Lab:** [likainuo.com/lab](https://likainuo.com/lab) (6-country digital affordability & median work-hour study)
 - **1-Page Resume:** [Kainuo_Li_Resume.pdf](https://likainuo.com/kainuo/Kainuo_Li_Resume.pdf)
 - **Email:** `me@likainuo.com`
 
@@ -18,11 +20,11 @@ Interested in **quantitative business, economics, and computer science** — bui
 
 | Repository | What it is | Stack |
 |---|---|---|
-| [`likainuo/likainuo-site`](https://github.com/likainuo/likainuo-site) | Bilingual personal website, scroll-driven landing page, `/catalog`, and `/lab` deployed on Vercel | Next.js · TypeScript · HTML/CSS/JS |
-| [`likainuo/pricing-lab`](https://github.com/likainuo/pricing-lab) | Exploratory notebook comparing nominal digital prices vs. local median work-hour burden across 6 countries | Python · TypeScript · React |
+| [`likainuo/pricing-lab`](https://github.com/likainuo/pricing-lab) | Empirical notebook comparing nominal digital prices vs. local median work-hour affordability across 6 countries using BLS & FRED data | Python · Pandas · TypeScript · React |
+| [`likainuo/likainuo-site`](https://github.com/likainuo/likainuo-site) | Bilingual (EN / ES) personal site with 60fps scroll-driven 3D character cinema, `/catalog`, and `/lab` | Next.js · TypeScript · Canvas · Vercel |
 
 ---
 
-### Currently Working On
-- **Coursework:** AP Computer Science Principles, AP Macroeconomics, Marketing, NC Math 2 (heading into AP CS A, Math 3H/4H, Chemistry I Honors in 11th grade)
-- **Next Build:** Upgrading `pricing-lab` with live public datasets (BLS / FRED) and running an independent home compute cost & pricing benchmark study.
+### Tools & Current Focus
+- **AI & Local Compute:** Daily AI-assisted development with **Claude, Muse, and Codex**; deploying and benchmarking open-weight models locally on a home **NVIDIA GB10 & RTX 5090** GPU cluster.
+- **Coursework:** AP Computer Science Principles, AP Macroeconomics, Marketing, NC Math 2 (advancing to AP CS A, NC Math 3H & 4H, Chemistry I Honors, American History H, and Marketing II H in 11th grade).
