@@ -10,7 +10,7 @@
 Focused on **quantitative business, economics, and computer science** — building empirical data tools, interactive web systems, and local AI workflows.
 
 - **Personal Website:** [likainuo.com](https://likainuo.com) (bilingual EN / ES · scroll-driven interactive portfolio)
-- **Interactive Pricing Lab:** [likainuo.com/lab](https://likainuo.com/lab) (6-country digital affordability & median work-hour study)
+- **Interactive Pricing Lab:** [likainuo.com/lab](https://likainuo.com/lab) (cross-border digital affordability & PPP pass-through study)
 - **1-Page Resume:** [Kainuo_Li_Resume.pdf](https://likainuo.com/kainuo/Kainuo_Li_Resume.pdf)
 - **Email:** `me@likainuo.com`
 
@@ -20,8 +20,8 @@ Focused on **quantitative business, economics, and computer science** — buildi
 
 | Repository | What it is | Stack |
 |---|---|---|
-| [`likainuo/pricing-lab`](https://github.com/likainuo/pricing-lab) | Empirical notebook comparing nominal digital prices vs. local median work-hour affordability across 6 countries using BLS & FRED data | Python · Pandas · TypeScript · React |
-| [`likainuo/likainuo-site`](https://github.com/likainuo/likainuo-site) | Bilingual (EN / ES) personal site with 60fps scroll-driven 3D character cinema, `/catalog`, and `/lab` | Next.js · TypeScript · Canvas · Vercel |
+| [`likainuo/pricing-lab`](https://github.com/likainuo/pricing-lab) | Empirical OLS study (`N = 414`, 18 countries × 23 digital titles) testing cross-border price pass-through ($\hat{\beta}_{\text{AAA}} = 0.150$ vs. $\hat{\beta}_{\text{Indie}} = 0.260$) using World Bank 2025 PPP, FRED/BLS wages & Steam Storefront APIs | Python · OLS · CSV/SVG · TypeScript |
+| [`likainuo/likainuo-site`](https://github.com/likainuo/likainuo-site) | Bilingual (EN / ES) personal site with direct-DOM scroll-driven character cinema, `/catalog`, and `/lab` | Next.js · TypeScript · Canvas · Vercel |
 
 ---
 
